@@ -1,0 +1,27 @@
+/* FILE: styles.css */
+:root{
+  --white:#ffffff;
+  --blue:#002fa7; /* deep blue */
+  --red:#c8102e;  /* barber red */
+  --black:#000000;
+  --gold:#D4AF37;
+  --padding:14px;
+}
+html,body{height:100%;margin:0;font-family:Inter,system-ui,Arial,Helvetica,sans-serif;background:linear-gradient(135deg,var(--white) 30%, transparent 30%), repeating-linear-gradient(135deg, var(--red) 0 16px, var(--white) 16px 32px, var(--blue) 32px 48px);}
+.container{max-width:420px;margin:18px auto;background:rgba(255,255,255,0.95);border-radius:12px;padding:12px;box-shadow:0 6px 18px rgba(0,0,0,0.12)}
+.brand{display:flex;align-items:center;gap:10px}
+.brand .logo{width:68px;height:68px;border-radius:8px;overflow:hidden;display:flex;align-items:center;justify-content:center}
+.brand-text h1{margin:0;font-size:20px;color:var(--black)}
+.card{padding:12px 8px}
+.owner{font-weight:600;margin-bottom:8px}
+.punches{display:flex;gap:8px;margin:8px 0}
+.dot{width:38px;height:38px;border-radius:8px;background:transparent;border:2px dashed rgba(0,0,0,0.12);display:inline-block}
+.dot.filled{background:linear-gradient(135deg,var(--gold),var(--black));border-style:solid;border-color:transparent}
+.summary{margin-top:8px;font-weight:700}
+.reward{margin-top:12px;font-size:16px}
+.qr-wrap{display:flex;justify-content:center;margin:12px 0}
+.qr-wrap img{width:160px;height:160px;border-radius:8px;background:#fff}
+.actions{display:flex;justify-content:center}
+button{background:var(--black);color:var(--white);padding:10px 14px;border-radius:10px;border:0}
+.help{font-size:12px;color:#333;text-align:center;margin-top:8px}
+
